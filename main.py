@@ -12,9 +12,9 @@ from pathlib import Path
 ENTRY = """Mahogany Teakwood inspired-by: an original blend from Bath & Body Works' public notes only, not its formula.
 One 240 ml jar, 65 mm across (194.4 g total).
 180 g soy wax; 14.4 g fragrance, an 8% load on the wax: rich mahogany 5.0 g, black teakwood 5.0 g, dark oak 2.9 g, frosted lavender 1.5 g. Wick: ECO 6 cotton.
-1. Stick the wick centred to the base of a warmed jar. Melt the wax in a jug in a water bath to 75°C, stirring.
+1. Stick the wick centred to the base of a warmed jar with a glue dot. Melt the wax in a jug in a water bath to 75°C, stirring.
 2. Off the heat, cool to 65°C, add the fragrance and stir gently for 2 minutes to bind it without whipping in air.
-3. At 58°C pour slowly down the inside wall, leaving 1 cm headspace. Hold the wick centred with a clothespin; leave undisturbed 24 hours.
+3. At 58°C pour slowly down the wall, leaving about 5 mm headspace. Centre the wick with a clothespin; rest 24 hours.
 The woods carry it: mahogany and teakwood first, dark oak under them, lavender only a cool lift on top, so it stays woody, not floral.
 Cure lidded 10 days before first burn for scent throw.
 Safety: trim the wick to 5 mm before each burn and never leave it unattended."""
